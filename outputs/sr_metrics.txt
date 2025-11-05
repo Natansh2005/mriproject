@@ -1,0 +1,1 @@
+PSNR(SR→LR vs LR) = 12.1696 dB

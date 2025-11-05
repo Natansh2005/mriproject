@@ -1,0 +1,14 @@
+export PYTHONPATH="$(pwd):$(pwd)/project:$(pwd)/project/models"
+
+python run.py \
+  --input "./inputs/ur_IXI022-Guys-0701-T1.nii.gz" \
+  --ddpm_pth "./model/ddpm" \
+  --vae_pth "./model/vae" \
+  --device cuda \
+  --steps 200 \
+  --plane coronal \
+  --roi_rel 0.43 0.58 0.18 0.18 \
+  --save_dir "./outputs"
+
+
+
